@@ -1,0 +1,10 @@
+body {
+	background: #f8f9fa;
+}
+main {
+	min-height: 100vh;
+}
+.card-wire {
+	border-radius: 6px;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.03);
+}
